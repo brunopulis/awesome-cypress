@@ -124,6 +124,7 @@ Online courses from that teach end-to-end testing with Cypress over multiple vid
 #### Visual Testing
 
 - [Applitools](https://applitools.com/tutorials/cypress.html)
+- [Buddy Visual Tests](https://buddy.works/docs/tests/visual-tests/e2e-frameworks/cypress) - Adds a `cy.takeSnap` command and compares each snapshot with an approved baseline across the browsers and devices set for the suite.
 - [Cypress Blink Test](https://github.com/PatrickWalker/cypress-visual-regression)
 - [Cypress Image Diff](https://github.com/uktrade/cypress-image-diff)
 - [Cypress Image Snapshot](https://github.com/palmerhq/cypress-image-snapshot)
