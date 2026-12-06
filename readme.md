@@ -120,6 +120,7 @@ Online courses from that teach end-to-end testing with Cypress over multiple vid
 #### Mobile Testing
 
 - [Cypress Device Emulate](https://github.com/sekharsdet/cypress-device-emulate) - Real mobile device emulation for Cypress (viewport, touch, device pixel ratio, user agent, and live orientation rotation) via the Chrome DevTools Protocol, correctly cascading through CSS media queries like `cy.viewport()` alone does not.
+- [layout-guards](https://github.com/stavares843/layout-guards) - Layout checks that find mobile and responsive-layout bugs a `scrollWidth` check misses: content pushed out of reach, clipped content, scroll lock, fixed bars covering controls and small tap targets.
 
 #### Visual Testing
 
