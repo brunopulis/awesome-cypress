@@ -27,6 +27,7 @@
       - [Authentication](#authentication)
       - [Component Testing](#component-testing)
       - [Forms](#forms)
+      - [Mobile Testing](#mobile-testing)
       - [Visual Testing](#visual-testing)
       - [Reporting](#reporting)
     - [Containers](#containers)
@@ -50,6 +51,7 @@ Official references of Cypress.
 
 ### Tools
 
+- [cookie-consent-check](https://github.com/stavares843/cookie-consent-check) - Commands that check no trackers load before a cookie consent choice or after deny-all, and only the allowed vendors after accepting, with Usercentrics, OneTrust, Cookiebot and IAB TCF v2.
 - [Cypress Commands](https://github.com/Lakitna/cypress-commands) - A collection of Cypress commands to extend and complement the defaults;
 - [Cypress Dark](https://github.com/bahmutov/cypress-dark) - Dark and Halloween color themes for Cypress.io test runner - [Gleb Bahmutov](https://github.com/bahmutov);
 - [Cypress Essencial Minmap](https://github.com/samlucax/cypress-essencial-mindmap) - An open-source mindmap with essentials tools - [Samuel Lucas](https://github.com/samlucax);
@@ -60,22 +62,26 @@ Official references of Cypress.
 - [Cypress Utils](https://github.com/trentrand/cypress-utils) - CLI tool to easily parallelize and stress-test your Cypress tests
 - [Cypress Wait Until](https://github.com/NoriSte/cypress-wait-until) - Adds waiting power to virtually everything. Use this plugin to wait for everything not expected by [Cypress wait](https://docs.cypress.io/api/commands/wait.html#Syntax) - [Stefano Magni](https://github.com/NoriSte).
 - [DeploySentinel](https://deploysentinel.com/) - `cypress open` for your CI. Eliminate flaky Cypress tests with DOM, network and console log captures from CI - [Mike Shi](https://github.com/MikeShi42)
+- [Mockatoo](https://mockatoo.globalunderdog.com) - Hosted mock OAuth provider that copies the sign-in pages of Google, GitHub, Microsoft and five others, so Cypress tests can log in without real accounts, CAPTCHAs or app registration.
 - [Moon](https://aerokube.com/moon/) - Platform for remote parallel Cypress tests execution working in Kubernetes cluster.
 - [Qualflare](https://github.com/Qualflare/qualflare-cypress) - Uploads results for history-based flaky-test detection, failure clustering, and release-risk scoring.
 - [skipper](https://github.com/get-skipper/skipper) - Real-time test execution control via Google Spreadsheet, enabling instant toggle without code changes.
 - [Sorry Cypress](https://github.com/agoldis/sorry-cypress/) - An open-source alternative to cypress dashboard - [Andrew Goldis](https://github.com/agoldis);
   Script for parallel Cypress specs execution locally - [Shelex Oleksandr Shevtsov](https://github.com/Shelex/)
 - [Specut](https://github.com/henryruhs/specut) - Cut massive test suites into equal chunks.
+-  [test-inventory](https://github.com/Huldoser/test-inventory) - Extract Cypress test titles, declared states and skip reasons from source without running the suite.
 - [Testward](https://testward.app) - GitHub App that flags which Cypress specs a pull request will break — at review time, even when the specs live in a separate repo.
 
 ### Complementary QA Tools
 
 - [Agent QA](https://github.com/vostride/agent-qa) - Open-source, self-improving QA agent for software teams. It runs natural-language web and mobile tests, keeps persistent testing context, and self-heals tests as applications change.
+- [Pie](https://pie.inc/) - Agentic testing platform for web, iOS and Android apps. Tests your pull requests like a real user, reports the bugs a user would actually hit, and opens a fix PR for your team to review.
 
 ### Courses
 
 Online courses from that teach end-to-end testing with Cypress over multiple videos. Note: Some of the courses require payment from their website.
 
+- [Software testing, test automation, and a11y courses at TAT School](https://talkingabouttesting.school)
 - [Curso de End to End Testing con Cypress](https://platzi.com/cursos/testing-cypress/)
 - [Cypress Modern Automation Testing from Scratch + Frameworks](https://www.udemy.com/course/cypress-tutorial/)
 - [Introduction to Cypress](https://testautomationu.applitools.com/cypress-tutorial/)
@@ -91,11 +97,14 @@ Online courses from that teach end-to-end testing with Cypress over multiple vid
 #### Authentication
 
 - [Cypress Keycloak Commands](https://github.com/Fredx87/cypress-keycloak-commands) - Cypress commands for authenticate users with Keycloak Identity Provider.
+- [Cypress Mails.ai](https://github.com/mailsai/mailsai/tree/main/packages/cypress) - Commands that give each test its own email address and wait for the verification code or magic link from your app.
 - [Cypress NTLM Auth](https://github.com/bjowes/cypress-ntlm-auth) - NTLM authentication support for Cypress.
 - [Cypress OTP](https://github.com/NoriSte/cypress-otp) - Valid OTP token generation for Cypress.
 - [Cypress receivemail](https://github.com/flovoice53-tech/cypress-receivemail) - Commands to read verification emails from a free disposable inbox (receivemail.dev), no signup or API key.
 - [Cypress Social Logins](https://github.com/lirantal/cypress-social-logins) - Cypress authentication flows using social network providers.
 - [Email Blackhole Cypress starter](https://github.com/nbs-applications/emailblackhole-cypress-starter) - Runnable example that tests a password-reset email end to end: waits for the email in a dummy SMTP inbox, opens its link, sets a new password. Free sessions need no signup.
+- [inbox-otp](https://github.com/stavares843/inbox-otp) - Commands that give each test its own address, wait for the email in a local Mailpit, MailHog or any IMAP mailbox, and return the one-time code or link from it.
+- [Maily](https://github.com/stormsia/maily) - Self-hosted temporary email REST API gateway with automated OTP and verification link extraction for E2E auth flows.
 
 #### Component Testing
 
@@ -111,9 +120,15 @@ Online courses from that teach end-to-end testing with Cypress over multiple vid
 
 - [Cypress Forms Commands](https://github.com/SamuelTrottier/cypress-forms-commands) - Easier form filling and validation
 
+#### Mobile Testing
+
+- [Cypress Device Emulate](https://github.com/sekharsdet/cypress-device-emulate) - Real mobile device emulation for Cypress (viewport, touch, device pixel ratio, user agent, and live orientation rotation) via the Chrome DevTools Protocol, correctly cascading through CSS media queries like `cy.viewport()` alone does not.
+- [layout-guards](https://github.com/stavares843/layout-guards) - Layout checks that find mobile and responsive-layout bugs a `scrollWidth` check misses: content pushed out of reach, clipped content, scroll lock, fixed bars covering controls and small tap targets.
+
 #### Visual Testing
 
 - [Applitools](https://applitools.com/tutorials/cypress.html)
+- [Buddy Visual Tests](https://buddy.works/docs/tests/visual-tests/e2e-frameworks/cypress) - Adds a `cy.takeSnap` command and compares each snapshot with an approved baseline across the browsers and devices set for the suite.
 - [Cypress Blink Test](https://github.com/PatrickWalker/cypress-visual-regression)
 - [Cypress Image Diff](https://github.com/uktrade/cypress-image-diff)
 - [Cypress Image Snapshot](https://github.com/palmerhq/cypress-image-snapshot)
@@ -134,6 +149,7 @@ Online courses from that teach end-to-end testing with Cypress over multiple vid
 - [Cypress log to output](https://github.com/flotwig/cypress-log-to-output)
 - [Cypress Mochawesome reporter](https://github.com/LironEr/cypress-mochawesome-reporter)
 - [Cypress Msteams reporter](https://github.com/maritome/cypress-msteams-reporter)
+- [Cypress Qualflare reporter](https://github.com/Qualflare/qualflare-cypress) - Writes a standardized report directory for upload by the Qualflare CLI, making no network calls during the run.
 - [Cypress Slack Reporter](https://github.com/you54f/cypress-slack-reporter)
 - [Cypress teamcity reporter](https://github.com/prma85/cypress-teamcity-reporter)
 - [Cypress terminal report](https://github.com/archfz/cypress-terminal-report)
