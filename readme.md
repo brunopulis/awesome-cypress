@@ -133,6 +133,7 @@ Online courses from that teach end-to-end testing with Cypress over multiple vid
 - [Cypress Image Snapshot](https://github.com/palmerhq/cypress-image-snapshot)
 - [Cypress Plugin Snapshots](https://github.com/meinaart/cypress-plugin-snapshots)
 - [Cypress Visual Regression](https://github.com/mjhea0/cypress-visual-regression)
+- [Delta-QA Vision](https://github.com/delta-qa-com/delta-qa-vision/tree/main/js) - Sends each checked page to the Delta-QA service, which compares it with the test's baseline and reports the visible differences. Open-source SDK (Apache-2.0); requires a Delta-QA account (free plan available).
 - [Happo](https://github.com/happo/happo-cypress)
 - [Micoo](https://github.com/Mikuu/Micoo/tree/master/clients/micoocypress)
 - [Percy](https://docs.percy.io/docs/cypress)
