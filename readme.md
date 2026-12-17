@@ -24,6 +24,7 @@
     - [Complementary QA Tools](#complementary-qa-tools)
     - [Courses](#courses)
     - [Plugins](#plugins)
+      - [Accessibility](#accessibility)
       - [Authentication](#authentication)
       - [Component Testing](#component-testing)
       - [Forms](#forms)
@@ -93,6 +94,11 @@ Online courses from that teach end-to-end testing with Cypress over multiple vid
 - [Testes automatizados com Cypress (intermediário)](https://www.udemy.com/course/testes-automatizados-com-cypress-intermediario/)
 
 ### Plugins
+
+#### Accessibility
+
+- [cypress-axe](https://github.com/component-driven/cypress-axe) - Runs axe-core accessibility checks in Cypress tests.
+- [TestMu AI Accessibility](https://www.testmuai.com/support/docs/cypress-v10-accessibility-test/) - Runs WCAG accessibility scans on Cypress tests executed on the TestMu AI cloud.
 
 #### Authentication
 
