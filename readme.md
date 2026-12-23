@@ -25,6 +25,7 @@
     - [Courses](#courses)
     - [Plugins](#plugins)
       - [Accessibility](#accessibility)
+      - [API](#api)
       - [Authentication](#authentication)
       - [Component Testing](#component-testing)
       - [Forms](#forms)
@@ -100,6 +101,10 @@ Online courses from that teach end-to-end testing with Cypress over multiple vid
 - [cypress-axe](https://github.com/component-driven/cypress-axe) - Runs axe-core accessibility checks in Cypress tests.
 - [TestMu AI Accessibility](https://www.testmuai.com/support/docs/cypress-v10-accessibility-test/) - Runs WCAG accessibility scans on Cypress tests executed on the TestMu AI cloud.
 - [wick-a11y](https://github.com/sclavijosuero/wick-a11y) - Cypress accessibility plugin (WCAG 2.2 A–AAA) using axe-core with runner highlights, voice feedback, and interactive severity-based HTML reports.
+
+#### API
+- [cypress-schema-validator](https://github.com/sclavijosuero/cypress-schema-validator) - Cypress plugin for API schema validation supporting plain JSON, Swagger, and OpenAPI schemas (via AJV) and Zod schemas.
+
 
 #### Authentication
 
