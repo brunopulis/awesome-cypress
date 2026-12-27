@@ -144,6 +144,7 @@ Online courses from that teach end-to-end testing with Cypress over multiple vid
 - [Happo](https://github.com/happo/happo-cypress)
 - [Micoo](https://github.com/Mikuu/Micoo/tree/master/clients/micoocypress)
 - [Percy](https://docs.percy.io/docs/cypress)
+- [Snapvisor](https://snapvisor.io/docs/cypress) - Adds a `cy.snapvisorScreenshot` command and uploads the screenshots when the run finishes. Each one is compared with the approved baseline and the result is posted as a status check on the pull request.
 - [TestMu AI SmartUI](https://www.testmuai.com/support/docs/smartui-cypress-sdk/) - Captures visual snapshots in Cypress tests with `@lambdatest/cypress-driver` and compares them with approved baselines.
 - [Visual Regression Tracker](https://github.com/Visual-Regression-Tracker/agent-cypress)
 - [Wopee](https://github.com/autonomous-testing/wopee.cy) - Visual regression testing plugin for Cypress by Wopee.io. Autonomous test maintenance with AI-powered healing.
