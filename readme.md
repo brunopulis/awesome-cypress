@@ -76,6 +76,7 @@ Official references of Cypress.
 ### Complementary QA Tools
 
 - [Agent QA](https://github.com/vostride/agent-qa) - Open-source, self-improving QA agent for software teams. It runs natural-language web and mobile tests, keeps persistent testing context, and self-heals tests as applications change.
+- [FlashIP](https://www.flaship.com/) - Global proxy network with static residential, datacenter, rotating residential and mobile IPs in 195+ countries, for geo-targeted Cypress runs and regional QA.
 - [Pie](https://pie.inc/) - Agentic testing platform for web, iOS and Android apps. Tests your pull requests like a real user, reports the bugs a user would actually hit, and opens a fix PR for your team to review.
 
 ### Courses
